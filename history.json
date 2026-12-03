@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41884885": {
-      "title": "Artificial Intelligence in Cardiovascular Medicine: Focus on Hypertension.",
-      "reported_at": "2026-06-05T23:12:57.677071"
-    },
-    "41944008": {
-      "title": "Blood Pressure Control and Mortality Among US Veterans.",
-      "reported_at": "2026-06-05T23:12:57.677071"
-    },
-    "41778326": {
-      "title": "Cold-Induced Hypertension as Life-Environment Disease in Winter: Focus on Data From Japan.",
-      "reported_at": "2026-06-05T23:12:57.677071"
-    },
-    "42216291": {
-      "title": "Adipose Tissue Inflammation, Oxidative Stress, and Altered Adipogenesis Are Associated With Dyslipidemia in Obesity: A Multiomics Profiling Study.",
-      "reported_at": "2026-06-05T23:12:57.677071"
-    },
-    "42225501": {
-      "title": "Lipoprotein(a) and risk of dementia: A propensity score-matched real-world analysis from a global federated research network.",
-      "reported_at": "2026-06-05T23:12:57.677071"
-    },
     "41264077": {
       "title": "Where U.S. Women Receive Primary Care: A Cross-Sectional Analysis.",
       "reported_at": "2026-06-08T23:13:15.991233"
@@ -1615,6 +1595,14 @@
     "43078116": {
       "title": "Brain insulin resistance in the development of obesity and type 2 diabetes: temporal trajectories in humans.",
       "reported_at": "2026-12-01T10:27:13.704560"
+    },
+    "43097062": {
+      "title": "Trends and causes of death among patients with polycystic kidney disease undergoing dialysis in Japan, 2010-2024: an analysis of a nationwide dialysis registry.",
+      "reported_at": "2026-12-03T21:21:59.905909"
+    },
+    "43123850": {
+      "title": "Circulating Elabela Levels in Kidney Transplant Recipients and Patients on Haemodialysis: A Cross-Sectional Comparative Analysis.",
+      "reported_at": "2026-12-03T21:21:59.905909"
     }
   }
 }
