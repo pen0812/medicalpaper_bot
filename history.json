@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42258055": {
-      "title": "Effects of cilostazol on renal function, renal blood flow, and long-term prognosis in patients with chronic kidney disease.",
-      "reported_at": "2026-06-11T23:24:15.048444"
-    },
-    "42250989": {
-      "title": "Sex and 30-day mortality in elderly critically Ill adults: A frailty-adjusted multinational analysis with frequentist and bayesian estimates.",
-      "reported_at": "2026-06-11T23:24:15.048444"
-    },
-    "42258825": {
-      "title": "Hypertension.",
-      "reported_at": "2026-06-12T23:18:50.981217"
-    },
-    "42261656": {
-      "title": "Subtypes of Hypertension 2 to 7 Years After First Pregnancy.",
-      "reported_at": "2026-06-12T23:18:50.981217"
-    },
     "42251856": {
       "title": "Cagrilintide-semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study.",
       "reported_at": "2026-06-14T23:11:04.102666"
@@ -1615,6 +1599,22 @@
     "42962686": {
       "title": "Clinical and metabolic subtypes of recent-onset adult type 1 diabetes: a prospective cohort study.",
       "reported_at": "2026-12-08T07:26:35.628104"
+    },
+    "43152204": {
+      "title": "Microbiota-Associated Taurine Metabolism and Vascular Function in Hypertension.",
+      "reported_at": "2026-12-11T11:25:13.999912"
+    },
+    "43158101": {
+      "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications.",
+      "reported_at": "2026-12-11T11:25:13.999912"
+    },
+    "43158107": {
+      "title": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study.",
+      "reported_at": "2026-12-11T11:25:13.999912"
+    },
+    "42993885": {
+      "title": "BPR-30901649, an Angiotensinogen-Targeting Small Interfering RNA, Achieves Ultra-Durable Target Silencing and Sustained Blood Pressure Reduction Through 20 Weeks in Hypertensive Nonhuman Primates.",
+      "reported_at": "2026-12-11T11:25:13.999912"
     }
   }
 }
