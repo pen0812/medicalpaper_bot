@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42250575": {
-      "title": "Efficacy and safety of retatrutide, a GIP, GLP-1, and glucagon receptor agonist, in people with type 2 diabetes and inadequate glycaemic control with diet and exercise (TRANSCEND-T2D-1): a double-blind, randomised, phase 3 trial.",
-      "reported_at": "2026-06-16T23:26:11.565550"
-    },
-    "42296065": {
-      "title": "Effects of local heat on metabolic health, frailty risk, and exercise adaptations in pre-diabetic older adults: Protocol for the Heat and Exercise in Aging as Therapy (HEAT) clinical trial.",
-      "reported_at": "2026-06-16T23:26:11.565550"
-    },
-    "42296503": {
-      "title": "Benefits and Harms of Pharmacologic Treatments in Adults With Overweight or Obesity: A Living Systematic Review and Network Meta-analysis for the American College of Physicians.",
-      "reported_at": "2026-06-16T23:26:11.565550"
-    },
-    "42301188": {
-      "title": "Implementation of Intermittently Scanned Continuous Glucose Monitoring and Changes in Hospitalizations and Health Care Costs in Insulin-Treated Type 2 Diabetes.",
-      "reported_at": "2026-06-16T23:26:11.565550"
-    },
-    "42248158": {
-      "title": "Efficacy and safety of finerenone in patients with chronic kidney disease: an individual participant data pooled analysis (INFINITY).",
-      "reported_at": "2026-06-16T23:26:11.565550"
-    },
     "42283370": {
       "title": "Sodium Bicarbonate for Critically Ill Adults with Metabolic Acidosis and Shock.",
       "reported_at": "2026-06-18T23:46:26.944475"
@@ -1595,6 +1575,26 @@
     "43147800": {
       "title": "SSTR2 as a potential off-target candidate in tirzepatide-associated gastrointestinal adverse events in Obstructive Sleep Apnea: Integrating FAERS database with network toxicology and molecular docking.",
       "reported_at": "2026-12-13T09:28:07.552912"
+    },
+    "43159101": {
+      "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+      "reported_at": "2026-12-14T09:52:27.174970"
+    },
+    "43149372": {
+      "title": "Obesity in hospitalized adults: what the internist needs to know.",
+      "reported_at": "2026-12-14T09:52:27.174970"
+    },
+    "43161558": {
+      "title": "Risk-Stratified Cannabis Screening and Acute Healthcare Utilization in Primary Care.",
+      "reported_at": "2026-12-14T09:52:27.174970"
+    },
+    "43173109": {
+      "title": "Clinical and immunological manifestations of parvovirus B19 infection in immunocompetent adults: the OPIP study.",
+      "reported_at": "2026-12-14T09:52:27.174970"
+    },
+    "43171344": {
+      "title": "Effects of a telehealth intervention on glycemic control, health literacy, and self-management in patients with poorly controlled type 2 diabetes: A quasi-experimental study.",
+      "reported_at": "2026-12-14T09:52:27.174970"
     }
   }
 }
