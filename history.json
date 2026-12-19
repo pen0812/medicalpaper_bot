@@ -1,33 +1,5 @@
 {
   "reported_pmids": {
-    "42283370": {
-      "title": "Sodium Bicarbonate for Critically Ill Adults with Metabolic Acidosis and Shock.",
-      "reported_at": "2026-06-18T23:46:26.944475"
-    },
-    "42294787": {
-      "title": "Identifying Contextual Barriers and Potential Solutions to Improving Hypertension Management in Rural Communities in the United States: Qualitative Study From 2 North Carolina Counties.",
-      "reported_at": "2026-06-19T22:59:43.808182"
-    },
-    "42299672": {
-      "title": "Single Interventions (Pharmacological or Renal Denervation) Are Not Sufficient to Achieve Blood Pressure Control in Resistant Hypertension a Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-19T22:59:43.808182"
-    },
-    "42096328": {
-      "title": "Peripheral artery disease in chronic kidney disease: an underestimated comorbidity.",
-      "reported_at": "2026-06-19T22:59:43.808182"
-    },
-    "42301927": {
-      "title": "Effects of gliflozins on bone health of patients with chronic kidney disease: a systematic review.",
-      "reported_at": "2026-06-20T23:10:22.496913"
-    },
-    "42301198": {
-      "title": "Tailoring dialysis prescription in a critically ill patient with AKI: the role of Regional Citrate Anticoagulation as a tool for acid-base optimization.",
-      "reported_at": "2026-06-20T23:10:22.496913"
-    },
-    "42309681": {
-      "title": "Severe Acute Meningoencephalitis Associated with Mycoplasma pneumoniae Infection in a Young Adult Successfully Treated with Immunotherapy.",
-      "reported_at": "2026-06-21T23:15:06.123867"
-    },
     "42166139": {
       "title": "Screening Children for Early-Stage Type 1 Diabetes.",
       "reported_at": "2026-06-22T23:23:17.368619"
@@ -1615,6 +1587,10 @@
     "43153472": {
       "title": "Preoperative GLP-1 receptor agonists and SGLT2 inhibitors are associated with lower 90-day infection-related failure after total knee arthroplasty in patients with Type 2 diabetes.",
       "reported_at": "2026-12-15T15:58:26.148883"
+    },
+    "43184857": {
+      "title": "Pathophysiology, evaluation, and treatment of metabolic alkalosis.",
+      "reported_at": "2026-12-19T01:02:24.552683"
     }
   }
 }
