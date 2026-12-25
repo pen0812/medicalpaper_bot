@@ -1,41 +1,5 @@
 {
   "reported_pmids": {
-    "42329861": {
-      "title": "Postoperative renal dysfunction and associated perioperative factors among patients undergoing major vascular surgery at Tikur Anbessa Specialized Hospital, Addis Ababa, Ethiopia.",
-      "reported_at": "2026-06-25T23:20:30.163050"
-    },
-    "42316052": {
-      "title": "Timing of renal-replacement therapy in patients with acute kidney injury and sepsis: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-25T23:20:30.163050"
-    },
-    "42323536": {
-      "title": "Sex differences in peritoneal dialysis duration and management among Japanese patients: a nationwide registry analysis.",
-      "reported_at": "2026-06-25T23:20:30.163050"
-    },
-    "42335946": {
-      "title": "Risk of CKD in biopsy-proven metabolic dysfunction-associated steatotic liver disease.",
-      "reported_at": "2026-06-25T23:20:30.163050"
-    },
-    "42345114": {
-      "title": "Rural Health and Health Disparities in Hypertension Management: A Scientific Statement From the American Heart Association.",
-      "reported_at": "2026-06-26T23:09:20.802963"
-    },
-    "42340964": {
-      "title": "An intervention study of the general practice management of older adults with cardiovascular metabolic comorbidities.",
-      "reported_at": "2026-06-26T23:09:20.802963"
-    },
-    "42333705": {
-      "title": "<i>LPA</i> Kringle IV Type-2 Genetic Variants Are Associated With Apolipoprotein (a) Size, Hypertension, and Nonfasting Glucose Levels.",
-      "reported_at": "2026-06-26T23:09:20.802963"
-    },
-    "42335143": {
-      "title": "Exploring the potential of community health workers in type-2 diabetes and hypertension management in Cambodia.",
-      "reported_at": "2026-06-26T23:09:20.802963"
-    },
-    "42363136": {
-      "title": "Real-world effectiveness of patiromer among hemodialysis patients: a one-year retrospective cohort study.",
-      "reported_at": "2026-06-27T23:03:46.319033"
-    },
     "42343270": {
       "title": "Nephrologist-performed point-of-care ultrasound enables early recognition of PTFE hemodialysis graft pseudoaneurysm: a case report.",
       "reported_at": "2026-06-28T23:03:21.974809"
@@ -1587,6 +1551,10 @@
     "43204581": {
       "title": "Prevalence of latent autoimmune diabetes in adults, β-cell function, and insulin resistance among adults clinically diagnosed with type 2 diabetes at a tertiary hospital in Mwanza, Tanzania: A cross-sectional study.",
       "reported_at": "2026-12-22T03:03:59.890753"
+    },
+    "43222715": {
+      "title": "Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.",
+      "reported_at": "2026-12-25T02:12:13.643059"
     }
   }
 }
