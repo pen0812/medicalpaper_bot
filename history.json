@@ -1,29 +1,5 @@
 {
   "reported_pmids": {
-    "42343270": {
-      "title": "Nephrologist-performed point-of-care ultrasound enables early recognition of PTFE hemodialysis graft pseudoaneurysm: a case report.",
-      "reported_at": "2026-06-28T23:03:21.974809"
-    },
-    "42343057": {
-      "title": "Trends in General Internal Medicine Patient and Care Complexity from 2017 to 2022 Across 21 Hospitals.",
-      "reported_at": "2026-06-29T23:00:15.035371"
-    },
-    "42361120": {
-      "title": "Awareness, attitudes, and barriers toward Transthyretin Amyloid Cardiomyopathy in Latin America: A questionnaire-based cross-sectional study.",
-      "reported_at": "2026-06-29T23:00:15.035371"
-    },
-    "42335093": {
-      "title": "Innovative screening for OSAS in patients with head and neck cancer using the apneal application: Protocol for a prospective single-centre study.",
-      "reported_at": "2026-06-29T23:00:15.035371"
-    },
-    "42337447": {
-      "title": "Impact of educational interventions on clinician knowledge, adherence, and satisfaction utilizing a CKD care pathway in primary care.",
-      "reported_at": "2026-06-29T23:00:15.035371"
-    },
-    "42348639": {
-      "title": "Embedding a primary care provider in sickle cell teams improves sickle cell care.",
-      "reported_at": "2026-06-29T23:00:15.035371"
-    },
     "41344888": {
       "title": "Cardiorenal outcomes of weight loss interventions in people with CKD and type 2 diabetes.",
       "reported_at": "2026-06-30T23:16:33.097031"
@@ -1555,6 +1531,10 @@
     "43222715": {
       "title": "Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.",
       "reported_at": "2026-12-25T02:12:13.643059"
+    },
+    "43234388": {
+      "title": "A Case of Mycobacterium abscessus subsp. bolletii Endophthalmitis During TNF-inhibitor Therapy Treated with a Systemic Multidrug Antimicrobial Regimen.",
+      "reported_at": "2026-12-27T01:13:29.930993"
     }
   }
 }
