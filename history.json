@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41344888": {
-      "title": "Cardiorenal outcomes of weight loss interventions in people with CKD and type 2 diabetes.",
-      "reported_at": "2026-06-30T23:16:33.097031"
-    },
-    "42361830": {
-      "title": "Intermittent fasting to treat diabetes: time to update clinical practice guidelines.",
-      "reported_at": "2026-06-30T23:16:33.097031"
-    },
-    "42366039": {
-      "title": "Early Remission of Type B Insulin Resistance Syndrome Achieved by Glucocorticoid-based Immunosuppressive Therapy and Visualized by Intermittently Scanned Continuous Glucose Monitoring.",
-      "reported_at": "2026-06-30T23:16:33.097031"
-    },
-    "42378225": {
-      "title": "Stress hyperglycemia ratio predicts mid- to long-term mortality in first-hospitalized type 2 diabetes: Nonlinear threshold and prognostic value.",
-      "reported_at": "2026-06-30T23:16:33.097031"
-    },
-    "42372278": {
-      "title": "Leveraging Real-World Evidence to Inform Regulatory, Clinical, and Coverage Decisions Related to Glucagon-Like Peptide-1-Based Therapies: Synopsis of a National Institute of Diabetes and Digestive and Kidney Diseases Workshop.",
-      "reported_at": "2026-06-30T23:16:33.097031"
-    },
     "42378236": {
       "title": "Early start of hemoadsorption is associated with improved kidney recovery in ICU patients with ischemic/reperfusion cause of rhabdomyolysis.",
       "reported_at": "2026-07-02T23:10:18.325681"
@@ -1535,6 +1515,10 @@
     "43234388": {
       "title": "A Case of Mycobacterium abscessus subsp. bolletii Endophthalmitis During TNF-inhibitor Therapy Treated with a Systemic Multidrug Antimicrobial Regimen.",
       "reported_at": "2026-12-27T01:13:29.930993"
+    },
+    "43222366": {
+      "title": "Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial.",
+      "reported_at": "2026-12-28T01:57:28.473463"
     }
   }
 }
