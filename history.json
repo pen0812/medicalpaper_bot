@@ -1,37 +1,5 @@
 {
   "reported_pmids": {
-    "42378236": {
-      "title": "Early start of hemoadsorption is associated with improved kidney recovery in ICU patients with ischemic/reperfusion cause of rhabdomyolysis.",
-      "reported_at": "2026-07-02T23:10:18.325681"
-    },
-    "42374228": {
-      "title": "Assessment of correlation between effluent fluid ionized calcium and post-filter ionized calcium in critically ill patients undergoing regional citrate anticoagulation in continuous renal replacement therapy (RCA-CRRT).",
-      "reported_at": "2026-07-02T23:10:18.325681"
-    },
-    "42374278": {
-      "title": "How pre-education affects patients choosing appropriate renal replacement treatment: a retrospective study.",
-      "reported_at": "2026-07-02T23:10:18.325681"
-    },
-    "41949705": {
-      "title": "Relationship between iron deficiency and corrected QT-interval prolongation in Japanese patients undergoing maintenance hemodialysis.",
-      "reported_at": "2026-07-02T23:10:18.325681"
-    },
-    "42374291": {
-      "title": "Multiparametric functional MRI for detection of early renal allograft dysfunction after kidney transplantation: a systematic review and meta-analysis.",
-      "reported_at": "2026-07-02T23:10:18.325681"
-    },
-    "41604274": {
-      "title": "Inclisiran in Patients with CKD: Post Hoc Pooled Analysis of Three Phase 3 Trials.",
-      "reported_at": "2026-07-03T23:06:16.882859"
-    },
-    "42396797": {
-      "title": "Central Systolic Blood Pressure and Left Ventricular Mass: Findings From the International 24-Hour Aortic Blood Pressure Consortium.",
-      "reported_at": "2026-07-03T23:06:16.882859"
-    },
-    "42396798": {
-      "title": "Metabolic and Safety Outcomes of Statin-Ezetimibe Versus High-Intensity Statin in Older Patients.",
-      "reported_at": "2026-07-03T23:06:16.882859"
-    },
     "41700725": {
       "title": "Bone turnover markers in the management of CKD-associated osteoporosis-a European consensus.",
       "reported_at": "2026-07-04T22:58:54.911096"
@@ -1535,6 +1503,10 @@
     "43227232": {
       "title": "Structured exercise and glycated hemoglobin in adults with type 2 diabetes: A Bayesian network meta-analysis and exploratory dose-response analysis.",
       "reported_at": "2026-12-29T04:08:40.403018"
+    },
+    "43248214": {
+      "title": "Acute kidney injury after cytoreductive surgery with hyperthermic intraperitoneal chemotherapy: A clinical minireview.",
+      "reported_at": "2026-12-31T02:12:59.129953"
     }
   }
 }
