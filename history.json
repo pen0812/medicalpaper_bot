@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "41700725": {
-      "title": "Bone turnover markers in the management of CKD-associated osteoporosis-a European consensus.",
-      "reported_at": "2026-07-04T22:58:54.911096"
-    },
-    "42380787": {
-      "title": "Association between food group intakes and metabolic acidosis in patients with non-dialysis-dependent chronic kidney disease.",
-      "reported_at": "2026-07-04T22:58:54.911096"
-    },
-    "41748381": {
-      "title": "When social issues become medical emergencies: Prevalence and patient characteristics of social emergency admissions in internal medicine.",
-      "reported_at": "2026-07-04T22:58:54.911096"
-    },
     "41887989": {
       "title": "Alcohol use: less is better. An umbrella systematic review of clinical interventions, policies, and dose-response health risks in adults.",
       "reported_at": "2026-07-06T23:10:26.832833"
@@ -1507,6 +1495,10 @@
     "43248214": {
       "title": "Acute kidney injury after cytoreductive surgery with hyperthermic intraperitoneal chemotherapy: A clinical minireview.",
       "reported_at": "2026-12-31T02:12:59.129953"
+    },
+    "43251334": {
+      "title": "Lipoprotein(a): a lost bet… for now.",
+      "reported_at": "2027-01-01T02:29:21.827420"
     }
   }
 }
